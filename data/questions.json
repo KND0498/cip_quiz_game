@@ -1,0 +1,44 @@
+[
+    {
+        "question": "¿Capital de Argentina?",
+        "options": [
+            "Córdoba",
+            "Rosario",
+            "Buenos Aires",
+            "Mendoza"
+        ],
+        "answer": "Buenos Aires",
+        "author": "System",
+        "type": "multiple"
+    },
+    {
+        "question": "¿San Pedro de Jujuy es la capital de la provincia?",
+        "options": [
+            "Verdadero",
+            "Falso"
+        ],
+        "answer": "Falso",
+        "author": "Player1",
+        "type": "boolean"
+    },
+    {
+        "question": "El Bana Sape?",
+        "options": [
+            "Verdadero",
+            "Falso"
+        ],
+        "answer": "Verdadero",
+        "author": "yo",
+        "type": "boolean"
+    },
+    {
+        "question": "H",
+        "options": [
+            "a",
+            "b"
+        ],
+        "answer": "b",
+        "author": "Xicor",
+        "type": "multiple"
+    }
+]

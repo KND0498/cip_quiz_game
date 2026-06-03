@@ -1,0 +1,12 @@
+[
+    {
+        "question": "El agua moja?",
+        "options": [
+            "Verdadero",
+            "Falso"
+        ],
+        "answer": "Verdadero",
+        "author": "Kalvin",
+        "type": "boolean"
+    }
+]

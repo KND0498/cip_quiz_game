@@ -1,0 +1,12 @@
+[
+    {
+        "question": "Ya tu sabe",
+        "options": [
+            "Verdadero",
+            "Falso"
+        ],
+        "answer": "Falso",
+        "author": "La red",
+        "type": "boolean"
+    }
+]
