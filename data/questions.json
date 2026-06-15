@@ -21,24 +21,4 @@
         "author": "Player1",
         "type": "boolean"
     },
-    {
-        "question": "El Bana Sape?",
-        "options": [
-            "Verdadero",
-            "Falso"
-        ],
-        "answer": "Verdadero",
-        "author": "yo",
-        "type": "boolean"
-    },
-    {
-        "question": "H",
-        "options": [
-            "a",
-            "b"
-        ],
-        "answer": "b",
-        "author": "Xicor",
-        "type": "multiple"
-    }
 ]
